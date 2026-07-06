@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MedFlow SIMRS - Sistem Informasi Manajemen Rumah Sakit</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script>
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        primary: "#2563eb",
+        "primary-dark": "#004ac6",
+        "primary-container": "#dbe1ff",
+        secondary: "#006a61",
+        "secondary-container": "#86f2e4",
+        tertiary: "#3e3fcc",
+        background: "#f8f9ff",
+        surface: "#ffffff",
+        "surface-container": "#e5eeff",
+        "surface-container-low": "#eff4ff",
+        "surface-container-high": "#dce9ff",
+        "on-surface": "#0b1c30",
+        "on-surface-variant": "#434655",
+        outline: "#737686",
+        "outline-variant": "#c3c6d7",
+        error: "#ba1a1a",
+        "error-container": "#ffdad6",
+        amber: { DEFAULT: "#b45309", container: "#fef3c7" },
+        emerald: { DEFAULT: "#047857", container: "#d1fae5" }
+      },
+      fontFamily: {
+        sans: ["Inter", "sans-serif"],
+        mono: ["JetBrains Mono", "monospace"]
+      },
+      borderRadius: { xl: "1rem", "2xl": "1.25rem" }
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body class="text-on-surface">
+<div id="app"></div>
+<div id="toast-root" class="fixed bottom-6 right-6 z-[100] flex flex-col gap-2"></div>
+<script src="app.js"></script>
+</body>
+</html>

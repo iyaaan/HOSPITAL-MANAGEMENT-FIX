@@ -1,0 +1,30 @@
+  body { font-family: 'Inter', sans-serif; background: #f8f9ff; color: #0b1c30; }
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; font-size: 20px; vertical-align: middle; line-height:1; }
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+  .glass { background: rgba(255,255,255,0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+  .card { background:#fff; border-radius:1rem; box-shadow: 0 1px 3px rgba(0,0,0,0.06); border:1px solid #eef1fb; }
+  .card:hover.card-hover { box-shadow: 0 10px 15px -3px rgba(0,0,0,0.08); }
+  .badge { display:inline-flex; align-items:center; gap:4px; font-size:12px; font-weight:600; padding:3px 10px; border-radius:9999px; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:6px; font-weight:600; border-radius:0.5rem; height:44px; padding:0 18px; transition:.15s; cursor:pointer; font-size:14px; }
+  .btn-primary { background:#2563eb; color:#fff; }
+  .btn-primary:hover { background:#1d4ed8; }
+  .btn-secondary { background:#fff; color:#2563eb; border:1px solid #c3c6d7; }
+  .btn-secondary:hover { background:#eff4ff; }
+  .btn-danger { background:#fff; color:#ba1a1a; border:1px solid #f3b8b8; }
+  .btn-danger:hover { background:#ffdad6; }
+  .input { width:100%; border:1px solid #dfe3ee; border-radius:0.75rem; height:44px; padding:0 14px; font-size:14px; background:#fff; }
+  .input:focus { outline:none; border-color:#2563eb; border-width:2px; padding:0 13px; }
+  textarea.input { height:auto; padding:10px 14px; }
+  .nav-link { display:flex; align-items:center; gap:12px; padding:11px 14px; border-radius:0.75rem; color:#434655; font-weight:500; font-size:14px; cursor:pointer; }
+  .nav-link:hover { background:#eff4ff; }
+  .nav-link.active { background:#2563eb; color:#fff; }
+  .fade-in { animation: fadeIn .25s ease; }
+  @keyframes fadeIn { from { opacity:0; transform:translateY(4px);} to {opacity:1; transform:translateY(0);} }
+  .modal-backdrop { background: rgba(11,28,48,0.45); backdrop-filter: blur(2px); }
+  table.data-table th { text-align:left; font-size:12px; font-weight:600; color:#434655; padding:10px 16px; border-bottom:1px solid #e5eeff; }
+  table.data-table td { padding:12px 16px; font-size:14px; border-bottom:1px solid #f1f4fc; }
+  table.data-table tr:last-child td { border-bottom:none; }
+  .toast { animation: fadeIn .2s ease, fadeOut .3s ease 2.7s forwards; }
+  @keyframes fadeOut { to { opacity:0; transform:translateY(-6px);} }
